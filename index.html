@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operating System - Home</title>
+
+<style>
+:root{
+  --bg:#020617;
+  --neon:#00f5ff;
+  --muted:#94a3b8;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI,Roboto,sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 15% 20%, #0ea5e9, transparent 35%),
+    radial-gradient(circle at 85% 80%, #22d3ee, transparent 35%),
+    var(--bg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#e5e7eb;
+  padding:20px;
+}
+
+.container{
+  width:95%;
+  max-width:900px;
+  text-align:center;
+}
+
+h1{
+  font-size:clamp(2.5rem,6vw,4.2rem);
+  letter-spacing:6px;
+  text-shadow:0 0 30px var(--neon);
+  margin-bottom:20px;
+}
+
+.subtitle{
+  font-size:1.2rem;
+  color:var(--muted);
+  margin-bottom:40px;
+}
+
+.unit{
+  display:inline-block;
+  background:rgba(255,255,255,0.06);
+  padding:35px 50px;
+  border-radius:28px;
+  backdrop-filter:blur(16px);
+  box-shadow:0 0 60px rgba(0,245,255,.25);
+  transition:0.3s ease;
+  text-decoration:none;
+  color:#e5e7eb;
+  font-weight:700;
+  font-size:1.2rem;
+}
+
+.unit:hover{
+  transform:translateY(-6px) scale(1.05);
+  box-shadow:0 0 90px rgba(0,245,255,.7);
+  background:rgba(0,245,255,0.12);
+}
+
+.divider{
+  width:140px;
+  height:3px;
+  margin:35px auto;
+  background:linear-gradient(90deg,transparent,var(--neon),transparent);
+}
+
+.footer{
+  margin-top:40px;
+  color:var(--muted);
+  font-size:0.95rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>OPERATING SYSTEM</h1>
+  <div class="subtitle">Fundamentals of Modern Computing</div>
+  <div class="divider"></div>
+
+  <a class="unit" href="units/unit1.html">Start Unit I: Introduction to OS</a>
+
+  <div class="divider"></div>
+  <div class="footer">© 2025 Thaha Nabeel K A – Learning Resources</div>
+</div>
+
+</body>
+</html>

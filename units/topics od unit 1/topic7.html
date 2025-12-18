@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Storage Management</title>
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{margin:0;font-family:Segoe UI,Roboto,sans-serif;background:var(--bg);color:#e5e7eb;padding:40px;line-height:1.9}
+.wrapper{max-width:900px;margin:auto}
+h2,h3{text-align:center;text-shadow:0 0 18px var(--neon)}
+h3{text-align:left;margin-top:40px}
+p, ul{margin-bottom:20px;font-size:1.05rem}
+ul li{margin-bottom:10px}
+img{width:100%;max-width:650px;margin:30px auto;display:block;border-radius:12px;box-shadow:0 0 25px rgba(0,245,255,.35)}
+.caption{text-align:center;color:var(--muted);font-size:.95rem;margin-top:-10px}
+.box{background:#020617;border-left:4px solid var(--neon);padding:20px;border-radius:12px;margin:25px 0}
+.back{display:inline-block;margin:20px 10px;padding:14px 36px;border-radius:40px;background:linear-gradient(90deg,var(--neon),#38bdf8);color:#020617;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<h2>Storage Management</h2>
+
+<p>
+<b>Storage Management</b> is an important responsibility of an <b>Operating System (OS)</b>. It deals with managing all storage devices such as <b>hard disks, SSDs, pen drives, CDs/DVDs</b> and ensures that data is stored safely, organized properly, and retrieved quickly whenever required.
+</p>
+
+<div class="box">
+<p>
+In simple words, storage management decides:
+</p>
+<ul>
+<li>Where data should be stored</li>
+<li>How much space each file gets</li>
+<li>How files are accessed and protected</li>
+<li>How unused space is reused efficiently</li>
+</ul>
+</div>
+
+<h3>1. Need for Storage Management</h3>
+<p>
+Computers store a huge amount of data. Without proper storage management, data may be lost, corrupted, or difficult to access. The operating system acts as a manager between the user and storage hardware.
+</p>
+<ul>
+<li>Improves system performance</li>
+<li>Prevents data loss</li>
+<li>Efficiently uses disk space</li>
+<li>Provides security and access control</li>
+</ul>
+
+<h3>2. File System</h3>
+<p>
+A <b>file system</b> is a method used by the OS to store, organize, and manage files on storage devices. Files are arranged in a structured manner using directories (folders).
+</p>
+<ul>
+<li>Each file has a name, size, location, and permissions</li>
+<li>Directories help in organizing related files together</li>
+<li>Examples: FAT32, NTFS, EXT4
+</li>
+</ul>
+
+
+<h3>3. Disk Space Allocation</h3>
+<p>
+Disk space allocation refers to how disk blocks are assigned to files. The OS uses different allocation techniques to store files efficiently.
+</p>
+<ul>
+<li><b>Contiguous Allocation</b> – Files are stored in continuous blocks</li>
+<li><b>Linked Allocation</b> – File blocks are linked together</li>
+<li><b>Indexed Allocation</b> – Uses an index block to track file blocks</li>
+</ul>
+
+<h3>4. Free Space Management</h3>
+<p>
+Free space management keeps track of unused disk space so that it can be allocated to new files when needed.
+</p>
+<ul>
+<li>Bit Vector method</li>
+<li>Linked list of free blocks</li>
+<li>Grouping and counting techniques</li>
+</ul>
+
+<h3>5. Access Control and Protection</h3>
+<p>
+The OS ensures that only authorized users can access or modify files. This is known as <b>file protection</b>.
+</p>
+<ul>
+<li>Read, Write, Execute permissions</li>
+<li>User authentication</li>
+<li>Prevents unauthorized access</li>
+</ul>
+
+<h3>6. Storage Hierarchy</h3>
+<p>
+Storage devices are arranged in a hierarchy based on speed, cost, and capacity. Faster storage is more expensive and smaller in size.
+</p>
+<ul>
+<li>Registers</li>
+<li>Cache Memory</li>
+<li>Main Memory (RAM)</li>
+<li>Secondary Storage (HDD/SSD)</li>
+</ul>
+
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL0I0tlD5E4Vmw-iA6M6MPTCfGgVtlsZrLFwNfggrrL_UQs8L_ltcTBJ8C2O6qNUXooVq2JCZd" alt="Storage Hierarchy Diagram">
+<p class="caption">Figure: Storage / Memory Hierarchy</p>
+
+<div class="box">
+<p><b>Exam Tip:</b> Storage management questions are frequently asked for <b>5 marks and 10 marks</b>. Always explain definitions, functions, and diagrams.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

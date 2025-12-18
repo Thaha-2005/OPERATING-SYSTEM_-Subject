@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Operating Systems – Unit I</title>
+<style>
+:root {
+  --bg: #020617;
+  --neon: #00f5ff;
+  --card: rgba(255,255,255,0.07);
+  --muted: #94a3b8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: #e5e7eb;
+  padding: 40px;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 3rem);
+  text-shadow: 0 0 20px var(--neon);
+  margin-bottom: 12px;
+}
+
+h3 {
+  text-align: center;
+  font-weight: 400;
+  color: var(--muted);
+  margin-bottom: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  padding: 26px;
+  text-decoration: none;
+  color: #e5e7eb;
+  transition: .35s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 45px rgba(0,245,255,.35);
+}
+
+.card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.card span {
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.home {
+  display: inline-block;
+  width: max-content;
+  margin: 60px auto 0;
+  padding: 16px 44px;
+  border-radius: 40px;
+  background: linear-gradient(90deg, var(--neon), #38bdf8);
+  color: #020617;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.home:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 0 60px rgba(0,245,255,.6);
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <h1>OPERATING SYSTEMS</h1>
+  <h3>Unit – I : Introduction & Operating System Structures</h3>
+
+  <div class="grid">
+    <a class="card" href="topics od unit 1/topic1.html">
+      <h4>Introduction to Operating Systems</h4>
+      <span>Purpose & Role of OS</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic2.html">
+      <h4>Computer System Organization</h4>
+      <span>CPU, Memory, I/O</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic3.html">
+      <h4>Computer System Architecture</h4>
+      <span>Von Neumann, SMP</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic4.html">
+      <h4>Operating System Structure</h4>
+      <span>Monolithic, Layered</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic5.html">
+      <h4>Process Management</h4>
+      <span>States & Scheduling</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic6.html">
+      <h4>Memory Management</h4>
+      <span>Allocation & Paging</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic7.html">
+      <h4>Storage Management</h4>
+      <span>Files & Disks</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic8.html">
+      <h4>System Calls</h4>
+      <span>User–Kernel Interface</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic9.html">
+      <h4>Types of System Calls</h4>
+      <span>Process, File, Device</span>
+    </a>
+    <a class="card" href="topics od unit 1/topic10.html">
+      <h4>System Programs</h4>
+      <span>Utilities & Tools</span>
+    </a>
+  </div>
+
+  <a class="home" href="../index.html">🏠 Back to Home</a>
+</div>
+</body>
+</html>

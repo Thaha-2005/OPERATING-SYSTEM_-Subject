@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operating System Structure</title>
+
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{
+  margin:0;
+  font-family:Segoe UI,Roboto,sans-serif;
+  background:var(--bg);
+  color:#e5e7eb;
+  padding:60px;
+  line-height:2.2;
+}
+.wrapper{max-width:1000px;margin:auto}
+h2{
+  text-align:center;
+  text-shadow:0 0 20px var(--neon);
+  margin-bottom:40px;
+  font-size:2.6rem;
+}
+h3{
+  margin-top:45px;
+  color:#7dd3fc;
+  font-size:1.7rem;
+}
+p{margin-bottom:22px;font-size:1.2rem}
+ul{margin-bottom:28px;padding-left:26px;font-size:1.18rem}
+li{margin-bottom:14px}
+img{
+  width:100%;
+  max-width:680px;
+  margin:40px auto;
+  display:block;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(0,245,255,.4)
+}
+.box{
+  background:#020617;
+  border-left:5px solid var(--neon);
+  padding:28px;
+  border-radius:16px;
+  margin:35px 0;
+  font-size:1.2rem;
+}
+.back{
+  display:inline-block;
+  margin:28px 12px;
+  padding:18px 46px;
+  border-radius:46px;
+  background:linear-gradient(90deg,var(--neon),#38bdf8);
+  color:#020617;
+  text-decoration:none;
+  font-weight:700;
+  font-size:1.1rem;
+}
+.caption{
+  text-align:center;
+  color:var(--muted);
+  font-size:1.05rem;
+}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<h2>Operating System Structure</h2>
+
+<p>
+<strong>Operating System Structure</strong> refers to the internal design of an operating system.
+It explains how different components of the OS are arranged and how they communicate with each other
+to manage hardware resources and provide services to users and applications.
+</p>
+
+<div class="box">
+<p><strong>In simple words:</strong>  
+OS structure is like the blueprint of an operating system.  
+It decides how the OS is built and how efficiently it works.</p>
+</div>
+
+<p>
+A good operating system structure improves <strong>performance</strong>,
+<strong>security</strong>, <strong>reliability</strong>, and makes the OS easier to
+<strong>develop, debug, and maintain</strong>.
+</p>
+
+<h3>Why OS Structure is Important</h3>
+
+<ul>
+<li>Makes the operating system easy to understand and modify</li>
+<li>Improves speed and efficient use of hardware</li>
+<li>Helps in better error handling and fault isolation</li>
+<li>Enhances system security and stability</li>
+<li>Allows new features to be added without disturbing the entire system</li>
+</ul>
+
+<h3>Types of Operating System Structures</h3>
+
+<p>
+Different operating systems use different structures based on their design goals.
+The most important OS structures are explained below in simple language.
+</p>
+
+<h3>1. Monolithic Structure</h3>
+<p>
+In a <strong>Monolithic OS</strong>, all operating system services run together in a single kernel.
+This includes process management, memory management, file system, and device drivers.
+</p>
+
+<ul>
+<li><strong>Advantages:</strong> Very fast execution, simple design</li>
+<li><strong>Disadvantages:</strong> Difficult to maintain, less secure, one error can crash the entire system</li>
+</ul>
+
+<p><strong>Example:</strong> Early UNIX Operating System</p>
+
+<h3>2. Layered Structure</h3>
+<p>
+In the <strong>Layered Structure</strong>, the operating system is divided into layers.
+Each layer performs a specific function and communicates only with adjacent layers.
+</p>
+
+<ul>
+<li><strong>Advantages:</strong> Easy debugging, better security, modular design</li>
+<li><strong>Disadvantages:</strong> Slower performance due to multiple layers</li>
+</ul>
+
+<h3>3. Microkernel Structure</h3>
+<p>
+In a <strong>Microkernel OS</strong>, only essential services such as memory management
+and inter-process communication run in kernel mode.
+Other services run in user mode.
+</p>
+
+<ul>
+<li><strong>Advantages:</strong> High reliability, strong security, fault isolation</li>
+<li><strong>Disadvantages:</strong> Slower due to message passing</li>
+</ul>
+
+<p><strong>Examples:</strong> MINIX, QNX</p>
+
+<h3>4. Modular Structure</h3>
+<p>
+In the <strong>Modular Structure</strong>, the kernel is small and extra features are added
+as modules when required. Modules can be loaded or removed without restarting the system.
+</p>
+
+<ul>
+<li><strong>Advantages:</strong> Flexible, scalable, easy updates, good performance</li>
+<li><strong>Disadvantages:</strong> Slight complexity in module management</li>
+</ul>
+
+<p><strong>Example:</strong> Linux Operating System</p>
+
+<h3>Real-World OS Structures</h3>
+
+<ul>
+<li><strong>Linux:</strong> Modular Monolithic Structure</li>
+<li><strong>Windows:</strong> Hybrid Structure (Monolithic + Microkernel concepts)</li>
+<li><strong>macOS:</strong> Hybrid Structure</li>
+</ul>
+
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn_9hlqP_WkXFZ5h37eKE8MSWM_UOAF0lgQ8rnW4kFcG2yuujP"
+     alt="Operating System Structure Diagram">
+
+<p class="caption">Figure: Different Types of Operating System Structures</p>
+
+<div class="box">
+<p>
+<strong>Exam Summary:</strong><br>
+Operating System Structure defines how OS components are organized and interact.
+A good structure improves performance, security, reliability, and maintainability
+of the operating system.
+</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

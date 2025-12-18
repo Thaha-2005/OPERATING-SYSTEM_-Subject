@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer System Architecture</title>
+
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{
+  margin:0;
+  font-family:Segoe UI,Roboto,sans-serif;
+  background:var(--bg);
+  color:#e5e7eb;
+  padding:60px;
+  line-height:2.2;
+}
+.wrapper{max-width:1000px;margin:auto}
+h2{
+  text-align:center;
+  text-shadow:0 0 20px var(--neon);
+  margin-bottom:40px;
+  font-size:2.6rem;
+}
+h3{
+  color:#38bdf8;
+  margin-top:45px;
+  font-size:1.7rem;
+}
+p{margin-bottom:22px;font-size:1.2rem}
+ul{margin-left:24px;margin-bottom:28px;font-size:1.18rem}
+li{margin-bottom:14px}
+
+img{
+  width:100%;
+  max-width:650px;
+  margin:40px auto;
+  display:block;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(0,245,255,.4)
+}
+
+.box{
+  background:#020617;
+  border-left:5px solid var(--neon);
+  padding:28px;
+  border-radius:16px;
+  margin:35px 0;
+  font-size:1.2rem
+}
+
+.back{
+  display:inline-block;
+  margin:25px 12px;
+  padding:18px 46px;
+  border-radius:46px;
+  background:linear-gradient(90deg,var(--neon),#38bdf8);
+  color:#020617;
+  text-decoration:none;
+  font-weight:700;
+  font-size:1.1rem
+}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<h2>Computer System Architecture</h2>
+
+<p>
+<strong>Computer System Architecture</strong> refers to the logical design and structure of a computer system.
+It explains how the hardware components are designed, organized, and how they interact with software to perform tasks.
+</p>
+
+<div class="box">
+<p><strong>In simple words:</strong> Computer architecture explains how a computer is designed internally and how instructions are executed.</p>
+</div>
+
+<p>
+Unlike computer organization (which focuses on physical connections), computer architecture focuses on
+<strong>design principles</strong>, <strong>instruction sets</strong>, and <strong>performance</strong>.
+The operating system is developed based on the system architecture.
+</p>
+
+<h3>Key Elements of Computer System Architecture</h3>
+<p>
+Architecture is made up of several important elements that decide how efficiently a computer works.
+</p>
+
+<ul>
+<li><strong>Processor Architecture:</strong> Defines instruction set, registers, and execution methods</li>
+<li><strong>Memory Architecture:</strong> Describes cache, RAM, and storage hierarchy</li>
+<li><strong>I/O Architecture:</strong> Explains how input and output devices communicate with the system</li>
+<li><strong>Bus Architecture:</strong> Defines data transfer paths between components</li>
+</ul>
+
+<h3>Types of Computer System Architecture</h3>
+
+<h3>1. Von Neumann Architecture</h3>
+<p>
+In this architecture, both <strong>data and instructions</strong> are stored in the same memory.
+The CPU accesses them one at a time.
+</p>
+<ul>
+<li>Simple and easy to design</li>
+<li>Suffers from <strong>Von Neumann bottleneck</strong> (slow performance)</li>
+</ul>
+
+<h3>2. Harvard Architecture</h3>
+<p>
+Harvard architecture uses <strong>separate memory</strong> for data and instructions.
+This allows simultaneous access and improves speed.
+</p>
+<ul>
+<li>Faster execution</li>
+<li>Used in microcontrollers and embedded systems</li>
+</ul>
+
+<h3>3. Modified Harvard Architecture</h3>
+<p>
+This architecture combines features of both Von Neumann and Harvard architectures.
+It is commonly used in modern computers.
+</p>
+<ul>
+<li>Improves performance</li>
+<li>Maintains simplicity</li>
+</ul>
+
+<h3>Impact of Architecture on Operating Systems</h3>
+<p>
+The design of an operating system depends heavily on the system architecture.
+Architecture affects:
+</p>
+<ul>
+<li>Process scheduling</li>
+<li>Memory management</li>
+<li>Multitasking and multiprocessing support</li>
+<li>Input and output handling</li>
+</ul>
+
+<h3>Importance of Computer System Architecture</h3>
+<p>
+Understanding architecture helps in designing efficient hardware and software systems.
+</p>
+<ul>
+<li>Improves system performance</li>
+<li>Supports parallel processing</li>
+<li>Efficient use of hardware resources</li>
+<li>Helps in OS and application development</li>
+</ul>
+
+<img src="https://media.licdn.com/dms/image/v2/D5612AQHlPQcwFYRWyA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1710573972131?e=2147483647&v=beta&t=ZqRVSgvKS7NF9h-ClUWQcJKcXUZqWAdJ2P7aqi904zk" alt="Computer Architecture Block Diagram">
+
+<div class="box">
+<p><strong>Exam Tip:</strong> Explain definition, types (Von Neumann, Harvard), advantages, and impact on OS with a neat diagram.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

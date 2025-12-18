@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Process Management</title>
+
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{
+  margin:0;
+  font-family:Segoe UI,Roboto,sans-serif;
+  background:var(--bg);
+  color:#e5e7eb;
+  padding:60px;
+  line-height:2.2;
+}
+.wrapper{max-width:1000px;margin:auto}
+h2{text-align:center;text-shadow:0 0 20px var(--neon);margin-bottom:40px;font-size:2.6rem}
+h3{margin-top:45px;color:#7dd3fc;font-size:1.7rem}
+p{margin-bottom:22px;font-size:1.2rem}
+ul{margin-left:28px;margin-bottom:28px;font-size:1.18rem}
+li{margin-bottom:14px}
+img{width:100%;max-width:680px;margin:40px auto;display:block;border-radius:18px;box-shadow:0 0 30px rgba(0,245,255,.4)}
+.box{background:#020617;border-left:5px solid var(--neon);padding:28px;border-radius:16px;margin:35px 0;font-size:1.2rem}
+a.back{display:inline-block;margin:28px 12px;padding:18px 46px;border-radius:46px;background:linear-gradient(90deg,var(--neon),#38bdf8);color:#020617;text-decoration:none;font-weight:700;font-size:1.1rem}
+.caption{text-align:center;color:var(--muted);font-size:1.05rem}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<h2>Process Management</h2>
+
+<p>
+<strong>Process Management</strong> is a core function of an operating system. A <strong>process</strong> is a program in execution, and the OS ensures that multiple processes run efficiently without interfering with each other.
+</p>
+
+<div class="box">
+<p><strong>In simple words:</strong>  
+The operating system is like a traffic controller for programs, deciding which process runs when and for how long.</p>
+</div>
+
+<p>
+In modern computers, multitasking allows several processes to run simultaneously. The OS allocates CPU time, memory, and I/O resources to ensure smooth execution.
+</p>
+
+<h3>Responsibilities of Process Management</h3>
+<ul>
+<li>Creating, scheduling, and terminating processes</li>
+<li>Allocating CPU and resources efficiently</li>
+<li>Suspending and resuming processes</li>
+<li>Providing synchronization and communication between processes</li>
+<li>Handling deadlocks and resource sharing</li>
+</ul>
+
+<h3>Process Control Block (PCB)</h3>
+<p>
+Each process has a data structure called <strong>Process Control Block (PCB)</strong> that contains all information required by the OS to manage it.
+</p>
+<ul>
+<li>Process ID (PID)</li>
+<li>Process state (New, Ready, Running, Waiting, Terminated)</li>
+<li>Program counter</li>
+<li>CPU registers</li>
+<li>Memory management info</li>
+<li>Priority and scheduling info</li>
+</ul>
+
+<h3>Process States</h3>
+<p>
+A process goes through several states during its lifetime:
+</p>
+<ul>
+<li><strong>New:</strong> Process is being created</li>
+<li><strong>Ready:</strong> Waiting for CPU allocation</li>
+<li><strong>Running:</strong> Currently executing on CPU</li>
+<li><strong>Waiting/Blocked:</strong> Waiting for I/O or other events</li>
+<li><strong>Terminated:</strong> Finished execution</li>
+</ul>
+
+<h3>CPU Scheduling</h3>
+<p>
+Since multiple processes may be ready to run, the OS uses <strong>CPU scheduling</strong> to decide which process gets CPU next. Common algorithms include:
+</p>
+<ul>
+<li><strong>First-Come, First-Served (FCFS):</strong> Processes are scheduled in order of arrival</li>
+<li><strong>Shortest Job Next (SJN):</strong> Process with shortest CPU burst time runs first</li>
+<li><strong>Priority Scheduling:</strong> Higher priority processes are scheduled first</li>
+<li><strong>Round Robin (RR):</strong> Each process gets CPU for a fixed time slice in turns</li>
+</ul>
+
+<h3>Inter-Process Communication (IPC)</h3>
+<p>
+Processes often need to communicate or share data. The OS provides mechanisms for <strong>Inter-Process Communication (IPC)</strong> such as:
+</p>
+<ul>
+<li>Shared memory</li>
+<li>Message passing</li>
+<li>Semaphores and signals</li>
+</ul>
+
+<h3>Example</h3>
+<p>
+Opening a web browser creates a process. If multiple tabs are open, the OS manages them as separate processes, allocating CPU time and memory so they work smoothly without crashing.
+</p>
+
+<img src="https://cdn-images-1.medium.com/max/900/1*WfpVwfeQXyfQ4nlqVlhd0Q.jpeg" alt="CPU Scheduling Queues">
+
+<div class="box">
+<p><strong>Exam Summary:</strong>  
+Process Management ensures that all programs run efficiently. The OS creates processes, manages CPU allocation, keeps track of process state via PCB, schedules processes, and handles inter-process communication and deadlocks.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

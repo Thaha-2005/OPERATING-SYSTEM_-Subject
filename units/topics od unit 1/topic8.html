@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Calls</title>
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{margin:0;font-family:Segoe UI,Roboto,sans-serif;background:var(--bg);color:#e5e7eb;padding:40px;line-height:1.9}
+.wrapper{max-width:900px;margin:auto}
+h2,h3{text-shadow:0 0 18px var(--neon)}
+h2{text-align:center;margin-bottom:25px}
+h3{margin-top:40px}
+p,ul{margin-bottom:20px;font-size:1.05rem}
+ul li{margin-bottom:10px}
+img{width:100%;max-width:650px;margin:30px auto;display:block;border-radius:12px;box-shadow:0 0 25px rgba(0,245,255,.35)}
+.caption{text-align:center;color:var(--muted);font-size:.95rem;margin-top:-10px}
+.box{background:#020617;border-left:4px solid var(--neon);padding:20px;border-radius:12px;margin:25px 0}
+.back{display:inline-block;margin:20px 10px;padding:14px 36px;border-radius:40px;background:linear-gradient(90deg,var(--neon),#38bdf8);color:#020617;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<h2>System Calls</h2>
+
+<p>
+<b>System Calls</b> are the mechanism used by a user program to request services from the <b>Operating System kernel</b>. Since user programs cannot directly access hardware or kernel resources, system calls act as a <b>bridge between user space and kernel space</b>.
+</p>
+
+<div class="box">
+<p><b>In simple words:</b> When a program needs to read a file, create a process, or communicate with another program, it uses system calls to ask the OS for help.</p>
+</div>
+
+<h3>1. Need for System Calls</h3>
+<p>
+User programs run in <b>user mode</b>, which has limited privileges. The operating system runs in <b>kernel mode</b>, which has full control over the system. System calls safely transfer control from user mode to kernel mode.
+</p>
+<ul>
+<li>Protects system resources</li>
+<li>Provides controlled access to hardware</li>
+<li>Ensures system security and stability</li>
+</ul>
+
+<h3>2. How System Calls Work</h3>
+<p>
+When a program makes a system call, the following steps occur:
+</p>
+<ul>
+<li>User program places request parameters</li>
+<li>A special instruction (trap) switches to kernel mode</li>
+<li>Kernel performs the requested service</li>
+<li>Control returns back to user program</li>
+</ul>
+
+<img src="https://scaler.com/topics/images/intro_system_call.webp" alt="System Call Interface">
+<p class="caption">Figure: System Call Interface</p>
+
+<h3>3. Types of System Calls</h3>
+<p>
+System calls are classified based on the services they provide:
+</p>
+<ul>
+<li><b>Process Control</b> – create, terminate, execute processes</li>
+<li><b>File Management</b> – create, read, write, delete files</li>
+<li><b>Device Management</b> – request and release devices</li>
+<li><b>Information Maintenance</b> – get system time, system data</li>
+<li><b>Communication</b> – message passing, shared memory</li>
+<li><b>Protection</b> – control access permissions</li>
+</ul>
+
+<h3>4. Examples of System Calls</h3>
+<ul>
+<li><b>fork()</b> – creates a new process</li>
+<li><b>exec()</b> – executes a program</li>
+<li><b>open()</b>, <b>read()</b>, <b>write()</b>, <b>close()</b> – file operations</li>
+<li><b>wait()</b> – waits for a process to complete</li>
+</ul>
+
+<h3>5. User Mode vs Kernel Mode</h3>
+<p>
+System calls are the only way to safely move from user mode to kernel mode.
+</p>
+<ul>
+<li>User Mode: Limited access, safer</li>
+<li>Kernel Mode: Full system access</li>
+</ul>
+
+<div class="box">
+<p><b>Exam Tip:</b> For 10-mark answers, explain definition, need, working steps, types, and draw the system call interface diagram.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

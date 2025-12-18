@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Management</title>
+
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{
+  margin:0;
+  font-family:Segoe UI,Roboto,sans-serif;
+  background:var(--bg);
+  color:#e5e7eb;
+  padding:60px;
+  line-height:2.2;
+}
+.wrapper{max-width:1000px;margin:auto}
+h2{text-align:center;text-shadow:0 0 20px var(--neon);margin-bottom:40px;font-size:2.6rem}
+h3{margin-top:45px;color:#7dd3fc;font-size:1.7rem}
+p{margin-bottom:22px;font-size:1.2rem}
+ul{margin-left:28px;margin-bottom:28px;font-size:1.18rem}
+li{margin-bottom:14px}
+img{width:100%;max-width:680px;margin:40px auto;display:block;border-radius:18px;box-shadow:0 0 30px rgba(0,245,255,.4)}
+.box{background:#020617;border-left:5px solid var(--neon);padding:28px;border-radius:16px;margin:35px 0;font-size:1.2rem}
+a.back{display:inline-block;margin:28px 12px;padding:18px 46px;border-radius:46px;background:linear-gradient(90deg,var(--neon),#38bdf8);color:#020617;text-decoration:none;font-weight:700;font-size:1.1rem}
+.caption{text-align:center;color:var(--muted);font-size:1.05rem}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<h2>Memory Management</h2>
+
+<p>
+<strong>Memory Management</strong> is a core function of an operating system. It handles the allocation, tracking, and protection of a computer’s <strong>main memory (RAM)</strong> to ensure smooth execution of programs.
+</p>
+
+<div class="box">
+<p><strong>In simple words:</strong> Memory management is like a librarian keeping track of which books (programs) are being read, which shelves are free, and making sure no one takes another person’s book.</p>
+</div>
+
+<p>
+When multiple programs run simultaneously, the OS decides <strong>which process gets memory</strong>, <strong>how much memory it gets</strong>, and <strong>for how long</strong>. Efficient memory management is vital for multitasking systems.
+</p>
+
+<h3>Why Memory Management is Important</h3>
+<ul>
+<li>Allows multiple programs to run simultaneously without conflicts</li>
+<li>Maximizes CPU utilization by ensuring processes have required memory</li>
+<li>Prevents one process from overwriting another process’s memory</li>
+<li>Maintains system stability and security</li>
+</ul>
+
+<h3>Responsibilities of Memory Management</h3>
+<ul>
+<li><strong>Tracking Memory Usage:</strong> Keeps records of free and occupied memory blocks</li>
+<li><strong>Memory Allocation:</strong> Assigns memory to processes when needed</li>
+<li><strong>Memory Deallocation:</strong> Frees memory when processes finish execution</li>
+<li><strong>Memory Protection:</strong> Prevents unauthorized access between processes</li>
+<li><strong>Swapping:</strong> Moves processes between main memory and secondary storage if needed</li>
+</ul>
+
+<h3>Memory Management Techniques</h3>
+<p>
+Different techniques are used to manage memory efficiently:
+</p>
+<ul>
+<li><strong>Paging:</strong> Divides memory into fixed-size blocks called pages, avoiding external fragmentation</li>
+<li><strong>Segmentation:</strong> Divides memory based on logical sections of a program, like code, data, and stack</li>
+<li><strong>Virtual Memory:</strong> Uses hard disk space to simulate additional RAM, allowing execution of programs larger than physical memory</li>
+</ul>
+
+<h3>Advantages of Virtual Memory</h3>
+<ul>
+<li>Allows execution of large programs without enough physical RAM</li>
+<li>Supports multitasking by efficiently swapping inactive processes to disk</li>
+<li>Provides memory isolation and security between processes</li>
+</ul>
+
+<img src="https://assets.enterprisestorageforum.com/uploads/2021/02/data-storage-memory-management-optimizing-computer-memory_6019c48f54470.png"
+     alt="Memory Management in OS">
+
+<p class="caption">Figure: Memory Management Techniques</p>
+
+<h3>Example</h3>
+<p>
+If you open a video editing software and a web browser together, the OS ensures both programs have enough memory. It may move inactive parts of one program to disk while allocating RAM to the active parts.
+</p>
+
+<div class="box">
+<p><strong>Exam Summary:</strong>  
+Memory Management ensures that all processes have the memory they need. It tracks memory, allocates and deallocates memory, protects processes, and uses techniques like paging, segmentation, and virtual memory to optimize performance.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>

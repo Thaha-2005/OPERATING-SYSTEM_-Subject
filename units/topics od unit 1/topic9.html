@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Types of System Calls</title>
+<style>
+:root{--bg:#020617;--neon:#00f5ff;--muted:#94a3b8}
+body{margin:0;font-family:Segoe UI,Roboto,sans-serif;background:var(--bg);color:#e5e7eb;padding:40px;line-height:1.9}
+.wrapper{max-width:900px;margin:auto}
+h2,h3{text-shadow:0 0 18px var(--neon)}
+h2{text-align:center;margin-bottom:25px}
+h3{margin-top:40px}
+p,ul{margin-bottom:20px;font-size:1.05rem}
+ul li{margin-bottom:10px}
+img{width:100%;max-width:650px;margin:30px auto;display:block;border-radius:12px;box-shadow:0 0 25px rgba(0,245,255,.35)}
+.caption{text-align:center;color:var(--muted);font-size:.95rem;margin-top:-10px}
+.box{background:#020617;border-left:4px solid var(--neon);padding:20px;border-radius:12px;margin:25px 0}
+.back{display:inline-block;margin:20px 10px;padding:14px 36px;border-radius:40px;background:linear-gradient(90deg,var(--neon),#38bdf8);color:#020617;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<h2>Types of System Calls</h2>
+
+<p>
+System calls are divided into different categories based on the type of service they provide to user programs. Each category performs a specific role in managing processes, files, devices, and communication.
+</p>
+
+<div class="box">
+<p><b>Note:</b> Classification of system calls is an important exam topic and is frequently asked for 5 and 10 marks.</p>
+</div>
+
+<h3>1. Process Control System Calls</h3>
+<p>
+These system calls are used to control the execution of processes. They allow creation, execution, and termination of processes.
+</p>
+<ul>
+<li>Create a new process</li>
+<li>Terminate a process</li>
+<li>Load and execute programs</li>
+<li>Wait for process completion</li>
+</ul>
+<p><b>Examples:</b> fork(), exec(), exit(), wait()</p>
+
+<h3>2. File Management System Calls</h3>
+<p>
+File management system calls handle operations related to files and directories stored on secondary storage.
+</p>
+<ul>
+<li>Create and delete files</li>
+<li>Open and close files</li>
+<li>Read and write file data</li>
+<li>Change file permissions</li>
+</ul>
+<p><b>Examples:</b> open(), read(), write(), close(), chmod()</p>
+
+<h3>3. Device Management System Calls</h3>
+<p>
+These system calls are used to request, control, and release hardware devices such as printers, disks, and I/O devices.
+</p>
+<ul>
+<li>Request and release devices</li>
+<li>Read and write data from devices</li>
+<li>Attach and detach devices</li>
+</ul>
+<p><b>Examples:</b> ioctl(), read(), write()</p>
+
+<h3>4. Information Maintenance System Calls</h3>
+<p>
+Information maintenance system calls are used to maintain system data and retrieve system-related information.
+</p>
+<ul>
+<li>Get system time and date</li>
+<li>Get or set system attributes</li>
+<li>Get process and file information</li>
+</ul>
+<p><b>Examples:</b> time(), getpid(), stat()</p>
+
+<h3>5. Communication System Calls</h3>
+<p>
+Communication system calls enable data exchange between processes, either on the same system or over a network.
+</p>
+<ul>
+<li>Create communication channels</li>
+<li>Send and receive messages</li>
+<li>Shared memory communication</li>
+</ul>
+<p><b>Examples:</b> pipe(), shmget(), send(), recv()</p>
+
+<h3>6. Protection System Calls</h3>
+<p>
+Protection system calls are used to control access to resources and ensure system security.
+</p>
+<ul>
+<li>Set access permissions</li>
+<li>Control user privileges</li>
+<li>Prevent unauthorized access</li>
+</ul>
+<p><b>Examples:</b> chmod(), umask()</p>
+
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20231017212555/Types-of-System-Calls-(3)-(2).png" alt="Types of System Calls">
+<p class="caption">Figure: Classification of System Calls</p>
+
+<div class="box">
+<p><b>Exam Tip:</b> For long answers, explain each type with definition, functions, and examples.</p>
+</div>
+
+<a class="back" href="../unit1.html">← Back to Topics</a>
+<a class="back" href="../../index.html">🏠 Back to Home</a>
+
+</div>
+</body>
+</html>
